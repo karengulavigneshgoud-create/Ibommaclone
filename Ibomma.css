@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+main{
+    border: 2px solid;
+    height: 110vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    
+}
+div{
+    border: 2px solid;
+    height: 650px;
+    width: 600px;
+    position: relative;
+    top: 20px;
+    background-color: white;
+    display: flexbox;
+    font-family: -apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+    background: #373737;   
+}
+div>div{
+    border: 2px solid;
+    height: 250px;
+    width: 550px;
+    margin:auto;
+   
+}
+main>div>#button1{
+    border: 2px solid #000;
+    height: 60px;
+    width: 120px;
+    position: relative;
+    bottom: 4%;
+    left: 78%;
+    background-color:  #000;
+    color: #ffff0a;
+}
+main>div>#button2{
+    border: 2px solid #000;
+    height: 50px;
+    width: 140px;
+    position: relative;
+    left: 38%;
+    background-color: #ffff0a;
+    font-family: inherit;
+    font-size: 1.5rem;
+    border-radius: 7px;
+  
+}
+#button2>a{
+    text-decoration: none;
+}
+main>div>img{
+    /* border: 2px solid; */
+    height: 70px;
+    width: 120px;
+    position: relative;
+    top: 6%;
+    left: 18%;
+}
+main>div>#one{
+    /* border: 2px solid red; */
+    text-align: center;
+    font-size: 1.2rem;
+    font-family: var(--lqd-h2-font-family,var(--lqd-heading-font-family));
+    color: #fff;
+}
+main>div>#two{
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #ccc;
+    line-height: 1.5;
+    padding: 20px 40px 0px 40px;
+    font-family: 'Roboto',sans-serif;
+}
